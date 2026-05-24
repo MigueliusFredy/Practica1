@@ -1,1 +1,3 @@
-primera linea de comadno 
+primera linea de comando 
+segunda linea de comando 
+tercera linea de comando 
